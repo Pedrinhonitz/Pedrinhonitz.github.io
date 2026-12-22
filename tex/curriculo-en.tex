@@ -30,11 +30,7 @@
 
 \section*{About}
 
-I started programming at 15, first with Arduino and then with Python on my own. At 16 I joined the market as a developer and, until 18, I worked on web backends with Django, Node.js, PHP, JavaScript, and TypeScript.
-
-In 2021 I started Computer Science at Universidade Federal da Fronteira Sul (UFFS), in Chapecó, where I still study. In early 2022 I left backend work for data engineering. Since then I have been building pipelines, modeling data, and orchestrating processes with Python, SQL, Airflow, GCP, and AWS.
-
-That mix of software and data lets me move across technical areas and work well with different teams.
+Data engineer whose path started in software development and, since 2022, has focused on pipelines, modeling, and cloud orchestration. I work with Python, SQL, Apache Airflow, and DBT, on AWS, GCP, and Azure, from extraction through to making data available. I contribute to the open source community.
 
 \section*{Education}
 
@@ -43,7 +39,29 @@ Bachelor's degree in Computer Science, Chapecó campus
 
 \section*{Professional experience}
 
-\textbf{BIP Brasil, Pro Carbono project (Bayer)} \hfill Sep 2024 to Aug 2026
+\textbf{ACT Digital (RD Saúde)} \hfill Dec 2026 to present \\
+\textit{Data Engineering Specialist III}
+\begin{itemize}
+    \item I implement the medallion architecture on Databricks, with Delta tables.
+    \item I create ETL and ELT pipelines with Spark and SQL.
+    \item I apply data quality and governance to tables and pipelines.
+    \item I tune pipelines and queries to reduce processing time.
+    \item I centralize data and manage access to that information.
+    \item I work on MLOps and the AI data chatbot.
+    \item I publish insights on a visualization site.
+\end{itemize}
+
+\textbf{Radix Engenharia e Software (Eneva)} \hfill Aug 2026 to Dec 2026 \\
+\textit{Senior Data Engineer V}
+\begin{itemize}
+    \item I orchestrate Apache Airflow pipelines, implemented with Docker.
+    \item I use Azure Blob Storage to manage files, history, and logs.
+    \item I extract text and images from PDF documents with OCR and distance models.
+    \item I process DWG files and generate PDFs with Python code.
+    \item I centralize documentation from sources such as SharePoint and the network into SDX.
+\end{itemize}
+
+\textbf{BIP Brasil (Bayer)} \hfill Sep 2024 to Aug 2026
 
 \textit{Senior Data Engineer} \hfill Aug 2025 to Aug 2026
 \begin{itemize}
@@ -94,14 +112,21 @@ Pull request merged into the official repository.
     \item I worked with maintainers through technical review until the change was approved and merged into the main codebase.
 \end{itemize}
 
+\textbf{\href{https://github.com/apache/airflow/pull/72348}{Apache Airflow (Apache Software Foundation)}} \\
+Pull request merged into the official repository.
+\begin{itemize}
+    \item I fixed the connection test in the UI when host and port were empty. Airflow read that as a new destination, skipped the saved password, and sent the masked credential to the hook.
+    \item I started treating a blank host and port as the same destination, and the masked value no longer counts as a new credential.
+\end{itemize}
+
 \section*{Technical skills}
 
 \begin{itemize}
     \item \textbf{Languages:} Python, SQL, TypeScript, JavaScript, Bash, Go, Java, C, C\texttt{++}, Haskell, and Ruby.
-    \item \textbf{Data engineering:} Apache Airflow, Astronomer Cosmos, DBT, Elementary, PySpark, AWS Glue, BigQuery, Snowflake, Amazon Athena, Luigi, and Dagster.
+    \item \textbf{Data engineering:} Apache Airflow, Astronomer Cosmos, DBT, Elementary, PySpark, AWS Glue, Luigi, and Dagster.
     \item \textbf{DevOps and infrastructure:} Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, and Linux.
-    \item \textbf{Databases:} PostgreSQL, SQL Server, Oracle, and Neo4j.
-    \item \textbf{Cloud:} Amazon Web Services (AWS) and Google Cloud Platform (GCP).
+    \item \textbf{Databases:} PostgreSQL, SQL Server, Oracle, Neo4j, Amazon Athena, BigQuery, MariaDB, Snowflake, and Databricks.
+    \item \textbf{Cloud:} Amazon Web Services (AWS), Google Cloud Platform (GCP), Oracle Cloud, and Microsoft Azure.
 \end{itemize}
 
 \section*{Languages}

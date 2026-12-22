@@ -445,6 +445,11 @@ section {
     gap: 16px;
 }
 
+.oss-list {
+    display: grid;
+    gap: 18px;
+}
+
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);

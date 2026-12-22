@@ -40,7 +40,7 @@
         <div class="container">
             <p class="eyebrow">Data Engineer</p>
             <h1>Pedro Henrique Klein</h1>
-            <p class="lede">I build pipelines, data models, and cloud orchestration. I work with Python, SQL, Airflow, DBT, AWS, and GCP, from data engineering to the code that supports it.</p>
+            <p class="lede">From extraction to production: pipelines, models, and cloud orchestration.</p>
             <ul class="hero-meta">
                 <li>Chapecó, SC, Brazil</li>
                 <li><a href="mailto:pedrohenriquekleinphg@gmail.com">pedrohenriquekleinphg@gmail.com</a></li>
@@ -56,9 +56,7 @@
     <section id="about">
         <div class="container prose">
             <h2 class="section-title">About</h2>
-            <p>I started programming at 15, first with Arduino and then with Python on my own. At 16 I joined the market as a developer and, until 18, I worked on web backends with Django, Node.js, PHP, JavaScript, and TypeScript.</p>
-            <p>In 2021 I started Computer Science at Universidade Federal da Fronteira Sul (UFFS), in Chapecó, where I still study. In early 2022 I left backend work for data engineering. Since then I have been building pipelines, modeling data, and orchestrating processes with Python, SQL, Airflow, GCP, and AWS.</p>
-            <p>That mix of software and data lets me move across technical areas and work well with different teams.</p>
+            <p>Data engineer whose path started in software development and, since 2022, has focused on pipelines, modeling, and cloud orchestration. I work with Python, SQL, Apache Airflow, and DBT, on AWS, GCP, and Azure, from extraction through to making data available. I contribute to the open source community.</p>
         </div>
     </section>
 
@@ -79,7 +77,43 @@
             <div class="timeline">
                 <article class="job">
                     <div class="company-head">
-                        <h3>BIP Brasil, Pro Carbono project (Bayer)</h3>
+                        <div>
+                            <h3>ACT Digital (RD Saúde)</h3>
+                            <h4>Data Engineering Specialist III</h4>
+                        </div>
+                        <p class="meta">Dec 2026 to present</p>
+                    </div>
+                    <ul>
+                        <li>I implement the medallion architecture on Databricks, with Delta tables.</li>
+                        <li>I create ETL and ELT pipelines with Spark and SQL.</li>
+                        <li>I apply data quality and governance to tables and pipelines.</li>
+                        <li>I tune pipelines and queries to reduce processing time.</li>
+                        <li>I centralize data and manage access to that information.</li>
+                        <li>I work on MLOps and the AI data chatbot.</li>
+                        <li>I publish insights on a visualization site.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <div class="company-head">
+                        <div>
+                            <h3>Radix Engenharia e Software (Eneva)</h3>
+                            <h4>Senior Data Engineer V</h4>
+                        </div>
+                        <p class="meta">Aug 2026 to Dec 2026</p>
+                    </div>
+                    <ul>
+                        <li>I orchestrate Apache Airflow pipelines, implemented with Docker.</li>
+                        <li>I use Azure Blob Storage to manage files, history, and logs.</li>
+                        <li>I extract text and images from PDF documents with OCR and distance models.</li>
+                        <li>I process DWG files and generate PDFs with Python code.</li>
+                        <li>I centralize documentation from sources such as SharePoint and the network into SDX.</li>
+                    </ul>
+                </article>
+
+                <article class="job">
+                    <div class="company-head">
+                        <h3>BIP Brasil (Bayer)</h3>
                         <p class="meta">Sep 2024 to Aug 2026</p>
                     </div>
 
@@ -150,6 +184,7 @@
     <section id="opensource">
         <div class="container">
             <h2 class="section-title">Open Source</h2>
+            <div class="oss-list">
             <article class="oss-card">
                 <h3><a class="project-link" href="https://github.com/apache/airflow/pull/66431" target="_blank" rel="noopener noreferrer">Apache Airflow (Apache Software Foundation)</a></h3>
                 <p class="meta">Pull request merged into the official repository</p>
@@ -158,6 +193,15 @@
                     <li>I worked with maintainers through technical review until the change was approved and merged into the main codebase.</li>
                 </ul>
             </article>
+            <article class="oss-card">
+                <h3><a class="project-link" href="https://github.com/apache/airflow/pull/72348" target="_blank" rel="noopener noreferrer">Apache Airflow (Apache Software Foundation)</a></h3>
+                <p class="meta">Pull request merged into the official repository</p>
+                <ul>
+                    <li>I fixed the connection test in the UI when host and port were empty. Airflow read that as a new destination, skipped the saved password, and sent the masked credential to the hook.</li>
+                    <li>I started treating a blank host and port as the same destination, and the masked value no longer counts as a new credential.</li>
+                </ul>
+            </article>
+            </div>
         </div>
     </section>
 
@@ -190,9 +234,6 @@
                         <li>Elementary</li>
                         <li>PySpark</li>
                         <li>AWS Glue</li>
-                        <li>BigQuery</li>
-                        <li>Snowflake</li>
-                        <li>Amazon Athena</li>
                         <li>Luigi</li>
                         <li>Dagster</li>
                     </ul>
@@ -215,6 +256,11 @@
                         <li>SQL Server</li>
                         <li>Oracle</li>
                         <li>Neo4j</li>
+                        <li>Amazon Athena</li>
+                        <li>BigQuery</li>
+                        <li>MariaDB</li>
+                        <li>Snowflake</li>
+                        <li>Databricks</li>
                     </ul>
                 </div>
                 <div class="skill-group">
@@ -222,6 +268,8 @@
                     <ul class="chips">
                         <li>Amazon Web Services (AWS)</li>
                         <li>Google Cloud Platform (GCP)</li>
+                        <li>Oracle Cloud</li>
+                        <li>Microsoft Azure</li>
                     </ul>
                 </div>
             </div>

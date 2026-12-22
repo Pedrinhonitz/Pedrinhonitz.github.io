@@ -30,11 +30,7 @@
 
 \section*{Sobre}
 
-Estudei programação desde os 15 anos, primeiro com Arduino e depois com Python, por conta própria. Aos 16 entrei no mercado como desenvolvedor e, até os 18, trabalhei em backend web com Django, Node.js, PHP, JavaScript e TypeScript.
-
-Em 2021 ingressei em Ciência da Computação na Universidade Federal da Fronteira Sul (UFFS), em Chapecó, onde sigo estudando. No início de 2022 saí do backend e fui para engenharia de dados. Desde então construo pipelines, modelo dados e orquestro processos com Python, SQL, Airflow, GCP e AWS.
-
-Essa mistura de desenvolvimento e dados me deixa transitar entre áreas técnicas e trabalhar bem com times diferentes.
+Engenheiro de dados com trajetória iniciada em desenvolvimento de software e, desde 2022, voltada a pipelines, modelagem e orquestração em nuvem. Atuo com Python, SQL, Apache Airflow e DBT, em AWS, GCP e Azure, da extração à disponibilização do dado. Contribuo para a comunidade open source.
 
 \section*{Formação acadêmica}
 
@@ -43,7 +39,29 @@ Bacharelado em Ciência da Computação, campus Chapecó
 
 \section*{Experiência profissional}
 
-\textbf{BIP Brasil, projeto Pro Carbono (Bayer)} \hfill Set 2024 a Ago 2026
+\textbf{ACT Digital (RD Saúde)} \hfill Dez 2026 até o momento \\
+\textit{Especialista em Engenharia de Dados III}
+\begin{itemize}
+    \item Implemento a arquitetura medalhão no Databricks, com tabelas Delta.
+    \item Crio pipelines de ETL e ELT com Spark e SQL.
+    \item Aplico qualidade e governança de dados nas tabelas e nos pipelines.
+    \item Otimizo pipelines e consultas para reduzir tempo de processamento.
+    \item Centralizo os dados e gerencio o acesso a essas informações.
+    \item Atuo em MLOps e no chatbot de dados com IA.
+    \item Disponibilizo insights em um site de visualização.
+\end{itemize}
+
+\textbf{Radix Engenharia e Software (Eneva)} \hfill Ago 2026 a Dez 2026 \\
+\textit{Engenheiro de Dados Sênior V}
+\begin{itemize}
+    \item Orquestro pipelines no Apache Airflow, implementado com Docker.
+    \item Uso Azure Blob Storage para gerenciar arquivos, histórico e logs.
+    \item Extraio texto e imagens de documentos PDF com OCR e modelos de distância.
+    \item Trato arquivos DWG e gero PDFs com código Python.
+    \item Centralizo documentação de fontes como SharePoint e rede no SDX.
+\end{itemize}
+
+\textbf{BIP Brasil (Bayer)} \hfill Set 2024 a Ago 2026
 
 \textit{Engenheiro de Dados Sênior} \hfill Ago 2025 a Ago 2026
 \begin{itemize}
@@ -94,14 +112,21 @@ Pull request aceito no repositório oficial.
     \item Trabalhei com os mantenedores na revisão técnica até a mudança ser aprovada e integrada ao código principal.
 \end{itemize}
 
+\textbf{\href{https://github.com/apache/airflow/pull/72348}{Apache Airflow (Apache Software Foundation)}} \\
+Pull request aceito no repositório oficial.
+\begin{itemize}
+    \item Corrigi o teste de conexão na interface quando host e porta vinham vazios. O Airflow lia isso como um destino novo, pulava a senha já salva e mandava a credencial mascarada para o hook.
+    \item Passei a tratar host e porta em branco como o mesmo destino, e o valor mascarado deixou de valer como credencial nova.
+\end{itemize}
+
 \section*{Habilidades técnicas}
 
 \begin{itemize}
     \item \textbf{Linguagens:} Python, SQL, TypeScript, JavaScript, Bash, Go, Java, C, C\texttt{++}, Haskell e Ruby.
-    \item \textbf{Engenharia de dados:} Apache Airflow, Astronomer Cosmos, DBT, Elementary, PySpark, AWS Glue, BigQuery, Snowflake, Amazon Athena, Luigi e Dagster.
+    \item \textbf{Engenharia de dados:} Apache Airflow, Astronomer Cosmos, DBT, Elementary, PySpark, AWS Glue, Luigi e Dagster.
     \item \textbf{DevOps e infraestrutura:} Docker, Kubernetes, Terraform, GitHub Actions, Jenkins e Linux.
-    \item \textbf{Bancos de dados:} PostgreSQL, SQL Server, Oracle e Neo4j.
-    \item \textbf{Cloud:} Amazon Web Services (AWS) e Google Cloud Platform (GCP).
+    \item \textbf{Bancos de dados:} PostgreSQL, SQL Server, Oracle, Neo4j, Amazon Athena, BigQuery, MariaDB, Snowflake e Databricks.
+    \item \textbf{Cloud:} Amazon Web Services (AWS), Google Cloud Platform (GCP), Oracle Cloud e Microsoft Azure.
 \end{itemize}
 
 \section*{Idiomas}
